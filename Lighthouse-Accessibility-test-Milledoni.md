@@ -5,7 +5,7 @@ Ik heb een toegankelijkheidstest uitgevoerd op mijn project van Milledoni.
 Screenshot uitslag van het lighthouse accessibility rapport: 
 <img width="1917" height="830" alt="ss lighthouse accessibility milledoni" src="https://github.com/user-attachments/assets/21d56109-715e-4f6a-818d-87ce4a5f5887" />
 
-**Problemen **
+**Problemen**
 
 1. Knoppen hebben geen toegankelijke naam: Als een knop geen toegankelijke naam heeft, kondigen schermlezers deze aan als 'knop', waardoor de knop onbruikbaar wordt voor gebruikers die afhankelijk zijn van schermlezers
 
